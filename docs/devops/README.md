@@ -8,3 +8,5 @@
 - [OpenSpec](../../oss/openspec.md)
 - [Renovate](../../oss/renovate.md)
 - [Playwright](../../oss/playwright.md)
+
+- [自律型 DevOps エージェント基盤 要件定義](autonomous-devops/requirements.md)
